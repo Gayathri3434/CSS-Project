@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    /* background: #06151c; */
+    background:linear-gradient(rgb(92, 2, 92),rgb(92, 2, 92));
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
+h1, h2 {
+    font-family: Georgia, serif;
+}
+a {
+    text-decoration: none;
+}
+header {
+    height: 70px;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background: #06151c; */
+}
+.logo h2 {
+    font-size: 25px;
+}
+.logo span {
+    display: block;
+    font-size: 9px;
+    margin-left: 35px;
+    letter-spacing: 1px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+nav a {
+    color: white;
+    font-size: 12px;
+}
+nav a:hover,
+nav .active {
+    color: #d5a43c;
+}
+#book {
+    background: #c99732;
+    padding: 12px 22px;
+    border-radius: 4px;
+}
+.hero {
+    height: 400px;
+    background:url("images/contact2.avif");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 7%;
+}
+.hero-content {
+    max-width: 600px;
+}
+.small-title,
+.cta p {
+    letter-spacing: 2px;
+}
+.hero h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+.hero-content > p {
+    line-height: 1.6;
+}
+.features {
+    display: flex;
+    gap: 45px;
+    margin-top: 30px;
+}
+.features div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.features b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.contact-section {
+    width: 92%;
+    margin: 18px auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr .9fr;
+    border: 1px solid #344249;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.contact-form,
+.contact-info {
+    padding: 18px 20px;
+}
+.contact-section h2,
+.location h2 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #08171d;
+    color: white;
+    border: 1px solid #344249;
+    border-radius: 5px;
+}
+textarea {
+    height: 100px;
+    resize: none;
+}
+.contact-form button {
+    background: #c99732;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.contact-form button {
+    display: block;
+    margin: 10px auto;
+}
+.info {
+    display: flex;
+    gap: 18px;
+    margin: 22px 0;
+}
+.info b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.info p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+.info strong {
+    font-size: 12px;
+}
+.contact-image {
+    position: relative;
+}
+.contact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.contact-image div {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 20px;
+}
+.contact-image h3 {
+    color: #d5a43c;
+    font-size: 40px;
+}
+.contact-image p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.location {
+    width: 92%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 25px;
+}
+.map,
+.quick {
+    background: #08171d;
+    padding: 18px;
+    border-radius: 8px;
+}
+.map img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+.quick-grid div {
+    text-align: center;
+    padding: 20px 8px;
+    border: 1px solid #29383e;
+    border-radius: 7px;
+}
+.quick-grid b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.quick-grid h3 {
+    font-size: 11px;
+    margin: 12px 0;
+}
+.quick-grid p,
+.quick-grid small {
+    font-size: 10px;
+    color: #bbb;
+    line-height: 1.5;
+}
+.cta {
+    min-height: 450px;
+    background: url("images/contact.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 10%;
+}
+.cta h2 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+.cta h3 {
+    color: #d5a43c;
+    font-family: cursive;
+    font-size: 30px;
+}
+.cta span {
+    font-size: 12px;
+}
+.cta a {
+    display: inline-block;
+    background: #c99732;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.facilities {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 25px 7%;
+    border-bottom: 1px solid #28373c;
+}
+.facilities div {
+    padding: 10px 25px;
+    border-right: 1px solid #28373c;
+}
+.facilities b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.facilities h3 {
+    display: inline;
+    margin-left: 15px;
+    font-size: 11px;
+}
+.facilities p {
+    margin-top: 10px;
+    margin-left: 40px;
+    color: #bbb;
+    font-size: 15px;
+}
+@media (max-width: 900px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .contact-section {
+        grid-template-columns: 1fr 1fr;
+    }
+    .contact-image {
+        display: none;
+    }
+    .location {
+        grid-template-columns: 1fr;
+    }
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .facilities {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+    nav {
+        gap: 12px;
+    }
+    nav a {
+        font-size: 10px;
+    }
+    #book {
+        padding: 9px 15px;
+    }
+    .hero {
+        height: 400px;
+        padding: 25px;
+    }
+    .hero h1 {
+        font-size: 40px;
+    }
+    .features {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+    .contact-image {
+        display: block;
+        height: 300px;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .location {
+        width: 94%;
+    }
+    .quick-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .cta {
+        padding: 30px;
+        justify-content: center;
+    }
+    .cta h2 {
+        font-size: 30px;
+    }
+    .facilities {
+        grid-template-columns: 1fr;
+    }
+    .facilities div {
+        border-right: none;
+        border-bottom: 1px solid #28373c;
+        padding: 15px;
+    }
+}

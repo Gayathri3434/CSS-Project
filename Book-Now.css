@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background:linear-gradient(rgb(92, 2, 92),rgb(92, 2, 92));
+    color: white;
+    font-family: Arial, sans-serif;
+}
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+}
+a {
+    text-decoration: none;
+}
+header {
+    height: 70px;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:linear-gradient(rgb(92, 2, 92),rgb(92, 2, 92));
+}
+.logo h2 {
+    font-size: 25px;
+}
+.logo span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-left: 35px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+nav a {
+    color: white;
+    font-size: 11px;
+}
+nav a:hover,
+nav .active {
+    color: #d5a43c;
+}
+#book {
+    background: #c99732;
+    padding: 12px 20px;
+    border-radius: 4px;
+    color: white;
+}
+.hero {
+    height: 500px;
+    background:url("images/booking.avif");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 6%;
+}
+.hero-content {
+    max-width: 600px;
+}
+.small-title {
+    color: #d5a43c;
+    letter-spacing: 2px;
+}
+.hero h1 {
+    font-size: 50px;
+    margin: 12px 0;
+}
+.hero-content > p {
+    line-height: 1.6;
+}
+.hero-features {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+.hero-features div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.hero-features b {
+    color: #d5a43c;
+    font-size: 24px;
+}
+.hero-features span {
+    font-size: 11px;
+    line-height: 1.5;
+}
+.availability {
+    width: 100%;
+    min-height: 200px;
+    margin: -1px auto 15px;
+    margin-top: 8px;
+    padding: 20px;
+    border: 1px solid #6c5220;
+    border-radius: 8px;
+}
+.availability h2{
+    text-align: center;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+.booking-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+}
+.booking-form label {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+input,
+select {
+    width: 100%;
+   padding: 12px;
+    background: #08171d;
+    color: white;
+    border: 1px solid #4b4c45;
+    border-radius: 5px;
+}
+.booking-form button{
+    border: none;
+    background: #c99732;
+    color: white;
+    padding: 13px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.benefits {
+    width: 80%;
+    margin: 15px auto 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid #29383e;
+    border-radius: 8px;
+}
+.benefits div {
+    text-align: center;
+    padding: 20px;
+    border-right: 1px solid #29383e;
+}
+.benefits-h1{
+    text-align: center;
+    font-size: 10px;
+}
+.benefits b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.benefits h3 {
+    font-size: 12px;
+    margin: 10px 0;
+}
+.benefits p {
+    color: #bbb;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.rooms {
+    width: 90%;
+    margin: auto;
+}
+.rooms h2{
+    text-align: center;
+    font-size: 15px;
+}
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+.room-card {
+    background: #08171d;
+    border: 1px solid #5d4720;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.room-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.room-content {
+    padding: 15px;
+}
+.room-content h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+.room-content p {
+    color: #bbb;
+    font-size: 11px;
+    line-height: 1.6;
+    min-height: 35px;
+}
+.room-content span {
+    display: block;
+    color: #ddd;
+    font-size: 10px;
+    margin: 15px 0;
+}
+.room-content h4 {
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.room-content a {
+    display: block;
+    background: #c99732;
+    color: white;
+    text-align: center;
+    padding: 9px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+.room-card:hover {
+    transform: translateY(-5px);
+    transition: .3s;
+}
+.why {
+    text-align: center;
+    width: 80%;
+    margin: 30px auto;
+    font-size: 10px;
+}
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid #29383e;
+    border-bottom: 1px solid #29383e;
+    margin-top: 15px;
+}
+.why-grid div {
+    text-align: center;
+    padding: 20px 10px;
+    border-right: 1px solid #29383e;
+}
+.why-grid b {
+    color: #d5a43c;
+    font-size: 25px;
+}
+.why-grid p {
+    margin-top: 10px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.copyright {
+    text-align: center;
+    padding: 15px;
+    color: #999;
+    font-size: 15px;
+}
+@media (max-width: 900px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .booking-form {
+        grid-template-columns: 1fr 1fr;
+    }
+    .room-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .benefits {
+        grid-template-columns: 1fr 1fr;
+    }
+    .why-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+    nav {
+        gap: 12px;
+    }
+    nav a {
+        font-size: 10px;
+    }
+    #book {
+        padding: 9px 15px;
+    }
+    .hero {
+        height: 400px;
+        padding: 25px;
+    }
+    .hero h1 {
+        font-size: 40px;
+    }
+    .hero-features {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .availability {
+        width: 94%;
+    }
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+    .benefits div {
+        border-right: none;
+        border-bottom: 1px solid #29383e;
+    }
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+    .room-card img {
+        height: 220px;
+    }
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .why-grid div {
+        border-bottom: 1px solid #29383e;
+    }
+    footer {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+}
